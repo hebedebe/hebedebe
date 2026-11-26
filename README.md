@@ -6,7 +6,7 @@ I mostly like to make surreal games, but I like to branch out into other genres 
 You can play my current favourite game [here](https://hebedebe.github.io/fish_climb)! ([Fish Climb](https://hebedebe.github.io/fish_climb))
 
 # Links
-- [Portfolio](https://hebedebe.github.io)
+- [Portfolio](https://oliveralcaraz.dev)
 - [Itch page](https://hebedebe.itch.io)
 - [LinkedIn](https://linkedin.com/in/oliveralcaraz)
 
